@@ -259,6 +259,7 @@
 <tr><td>100</td><td>VimsAI API 聚合平台</td><td><a href="https://www.vimsai.com" target="_blank">https://www.vimsai.com</a></td><td>💰🎉✨✌💪</td><td>兼容 OpenAI 标准的全球 AI 模型接入平台，900+ 模型。</td></tr>
 <tr><td>101</td><td>xcode</td><td><a href="https://xcode.best/" target="_blank">https://xcode.best/</a></td><td></td><td>claudecode专用，多渠道支持</td></tr>
 <tr><td>102</td><td>skapi</td><td><a href="https://jk.skcdn.cn/" target="_blank">https://jk.skcdn.cn/</a></td><td></td><td>支持claudecode,价额便宜</td></tr>
+<tr><td>103</td><td>API 快连 (apikl)</td><td><a href="https://www.apikl.com" target="_blank">https://www.apikl.com</a></td><td></td><td>Claude / Codex / Gemini 官方直连中转，稳·快·省，支持 Claude Code、Codex、Gemini CLI，接入文档 https://docs.apikl.com</td></tr>
 </tbody></table>
 
 
